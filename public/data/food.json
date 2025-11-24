@@ -1,0 +1,23 @@
+[
+	{
+		'name': 'meat_average',
+		'Text': 'Meat',
+		'emissions_ratio': 3.967,
+		'emissions_total': 20994800000
+	},	{
+		'name': 'fish',
+		'Text': 'Pescetarian',
+		'emissions_ratio': 2.157,
+		'emissions_total': 11417200000
+	},	{
+		'name': 'vegetarian',
+		'Text': 'Vegetarian',
+		'emissions_ratio': 2.102,
+		'emissions_total': 11125200000
+	},	{
+		'name': 'vegan',
+		'Text': 'Vegan',
+		'emissions_ratio': 1.595,
+		'emissions_total': 8438800000
+	},
+]
